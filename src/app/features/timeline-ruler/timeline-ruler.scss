@@ -1,0 +1,28 @@
+:host ::ng-deep .vis-timeline {
+  height: 150px;
+  border: none;
+  background: transparent;
+}
+
+:host ::ng-deep .vis-time-axis {
+  transform: translateY(80px);
+}
+
+:host ::ng-deep .episodio {
+  top: 20px !important;
+  height: 22px;
+  border-radius: 4px;
+  color: white;
+  line-height: 22px;
+  font-size: 11px;
+  border: none;
+}
+
+:host ::ng-deep .tipo-a { background: #2563eb; }
+:host ::ng-deep .tipo-b { background: #f59e0b; }
+
+:host ::ng-deep .mobile-box {
+  background: rgba(239, 68, 68, 0.25);
+  border: 2px solid #ef4444;
+  z-index: 999;
+}
